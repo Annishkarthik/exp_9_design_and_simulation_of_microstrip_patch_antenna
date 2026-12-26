@@ -1,4 +1,4 @@
-<img width="1080" height="1576" alt="image" src="https://github.com/user-attachments/assets/76a4ea1f-ef36-4cfa-8767-d65bfbab93e2" /># exp_9_design_and_simulation_of_microstrip_patch_antenna
+
 Design and Simulation of a Microstrip Patch Antenna using using Ansys HFSS
 
 # Experiment 9 — Design and Simulation of a Microstrip Patch Antenna Using Ansys HFSS
